@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "io.github.charausej.odotrack",
+        "sha256_cert_fingerprints": ["0E:0E:3C:BC:D8:BE:54:AC:E0:F2:70:3F:D9:E2:29:B7:45:22:6B:40:2E:F7:57:B9:DA:7E:62:31:D6:3B:47:56"]
+      }
+    }]
