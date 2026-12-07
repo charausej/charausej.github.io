@@ -1,8 +1,11 @@
 [{
-      "relation": ["delegate_permission/common.handle_all_urls"],
-      "target": {
-        "namespace": "android_app",
-        "package_name": "io.github.charausej.odotrack",
-        "sha256_cert_fingerprints": ["49:50:C5:6D:65:69:03:E8:7D:FA:0F:36:FC:90:6E:5B:22:B8:8E:4B:9A:BA:2E:93:AA:85:57:75:75:D4:A1:30"]
-      }
-    }]
+  "relation": ["delegate_permission/common.handle_all_urls"],
+  "target": {
+    "namespace": "android_app",
+    "package_name": "io.github.charausej.odotrack",
+    "sha256_cert_fingerprints": [
+      "49:50:C5:6D:65:69:03:E8:7D:FA:0F:36:FC:90:6E:5B:22:B8:8E:4B:9A:BA:2E:93:AA:85:57:75:75:D4:A1:30",
+      "BD:A6:3A:7D:57:0E:29:3A:B9:EB:80:8C:70:CE:9D:B3:CE:CA:12:EC:37:7C:8B:8D:6F:7D:38:D1:CA:D9:72:B0"
+    ]
+  }
+}]
