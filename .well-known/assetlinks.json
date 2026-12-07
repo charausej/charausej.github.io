@@ -3,6 +3,6 @@
       "target": {
         "namespace": "android_app",
         "package_name": "io.github.charausej.odotrack",
-        "sha256_cert_fingerprints": ["0E:0E:3C:BC:D8:BE:54:AC:E0:F2:70:3F:D9:E2:29:B7:45:22:6B:40:2E:F7:57:B9:DA:7E:62:31:D6:3B:47:56"]
+        "sha256_cert_fingerprints": ["49:50:C5:6D:65:69:03:E8:7D:FA:0F:36:FC:90:6E:5B:22:B8:8E:4B:9A:BA:2E:93:AA:85:57:75:75:D4:A1:30"]
       }
     }]
