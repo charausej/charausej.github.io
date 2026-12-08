@@ -1,13 +1,28 @@
-[{
-  "relation": ["delegate_permission/common.handle_all_urls"],
-  "target": {
-    "namespace": "android_app",
-    "package_name": "io.github.charausej.odotrack",
-    "sha256_cert_fingerprints": [
-      "49:50:C5:6D:65:69:03:E8:7D:FA:0F:36:FC:90:6E:5B:22:B8:8E:4B:9A:BA:2E:93:AA:85:57:75:75:D4:A1:30",
-      "BD:A6:3A:7D:57:0E:29:3A:B9:EB:80:8C:70:CE:9D:B3:CE:CA:12:EC:37:7C:8B:8D:6F:7D:38:D1:CA:D9:72:B0",
-      "D0:87:BC:33:F7:AB:BD:FB:B1:29:5A:E7:93:7C:B6:D5:31:66:58:C7:08:99:0B:4B:38:DA:77:57:9F:23:58:14",
-      "E5:30:BA:40:10:3A:9E:0D:FF:24:27:B3:4D:63:AE:D2:6E:56:3D:B6:69:AF:E5:E9:AF:D4:2D:31:27:F1:97:D8"
-    ]
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "io.github.charausej.odotrack",
+      "sha256_cert_fingerprints": [
+        "49:50:C5:6D:65:69:03:E8:7D:FA:0F:36:FC:90:6E:5B:22:B8:8E:4B:9A:BA:2E:93:AA:85:57:75:75:D4:A1:30",
+        "BD:A6:3A:7D:57:0E:29:3A:B9:EB:80:8C:70:CE:9D:B3:CE:CA:12:EC:37:7C:8B:8D:6F:7D:38:D1:CA:D9:72:B0",
+        "D0:87:BC:33:F7:AB:BD:FB:B1:29:5A:E7:93:7C:B6:D5:31:66:58:C7:08:99:0B:4B:38:DA:77:57:9F:23:58:14",
+        "E5:30:BA:40:10:3A:9E:0D:FF:24:27:B3:4D:63:AE:D2:6E:56:3D:B6:69:AF:E5:E9:AF:D4:2D:31:27:F1:97:D8"
+      ]
+    }
+  },
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "io.github.charausej.daybook",
+      "sha256_cert_fingerprints": [
+        "3D:1B:AA:51:76:5C:61:71:79:F7:41:3E:E6:78:9D:C6:DC:86:3D:29:CB:3F:4A:5C:06:A1:DC:7E:8D:27:20:EE",
+        "57:30:EA:E7:65:94:AE:3B:39:DE:89:83:D9:F0:36:C5:B9:91:57:C1:83:CE:89:92:36:C3:AF:2A:0A:80:50:6F",
+        "1F:1D:3E:A8:99:14:96:F6:3C:B4:3F:74:7E:BF:BE:56:7A:87:A4:C6:AD:C4:CE:6E:03:E8:B3:9F:0C:E5:28:81",
+        "E7:98:09:A9:2B:17:13:3D:3A:20:9C:27:1E:F6:87:69:C8:E5:6E:9A:58:1A:73:7D:56:DB:16:24:0A:DE:7D:64"
+      ]
+    }
   }
-}]
+]
